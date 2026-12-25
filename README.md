@@ -65,7 +65,7 @@ node --env-file=.env src/server.js
 
 1. Push this repository (or the `license-backend/` folder) to GitHub/GitLab.
 2. In Render, create a new **Web Service** (or import `render.yaml` Blueprint):
-   - **Root Directory:** `license-backend`
+   - **Root Directory:** *(leave empty — `package.json` is at the repo root)*
    - **Runtime:** Node (20+)
    - **Build Command:** *(leave empty — zero external dependencies)*
    - **Start Command:** `npm start`

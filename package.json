@@ -1,0 +1,17 @@
+{
+  "name": "document-signer-license-backend",
+  "version": "1.0.0",
+  "description": "Standalone Render backend for Ed25519 offline activation keys (Paystack webhooks + trial requests via Resend).",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "keys:generate": "node scripts/generate-keys.mjs"
+  },
+  "license": "MIT"
+}
